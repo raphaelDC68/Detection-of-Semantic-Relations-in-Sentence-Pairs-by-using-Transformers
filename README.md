@@ -1,0 +1,2 @@
+# Detection-of-Semantic-Relations-in-Sentence-Pairs-by-using-Transformers
+Exploration of Transformers (BERT, T5) for NLP on PAWS (paraphrase) and SNLI datasets. Workflow includes tokenization, embeddings, and optimized fine-tuning. Results demonstrate BERT's strong capacity to discriminate contextual nuances with high accuracy, confirming Transformers as a robust approach for semantic understanding in NLP.
